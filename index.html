@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>โครงสร้างโลก</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-attachment: fixed;
+    color: #e0f7fa;
+}
+
+#earth-container {
+    width: 792px;
+    height: 481px;
+    margin: 20px auto;
+    border: 5px solid #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.7);
+    background: url('earth.png') center center/cover no-repeat;
+}
+
+button.layer-btn {
+    background-color: #00bcd4;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+button.layer-btn:hover {
+    background-color: #0097a7;
+}
+
+/* ปุ่มสมาชิกกลุ่มมุมบนขวา */
+#group-btn {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    z-index: 1000;
+}
+
+.layer-section {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 10px;
+    display: none;
+}
+
+h1, h2 {
+    text-align: center;
+    text-shadow: 0 0 10px #00f0ff;
+}
+h3 {
+    color: #00e5ff;
+}
+ul li {
+    margin-bottom:5px;
+}
+</style>
+</head>
+<body>
+
+<h1>🌎 โครงสร้างโลก 🌎</h1>
+
+<button id="group-btn" onclick="alert('สมาชิกกลุ่ม:\n1. นายกิตติกวิน ศรีหอมเหิน เลขที่1 ม.6/2\n2. นายสวราชย์ จันทร์ชีระ เลขที่2 ม.6/2\n3. นายพีรพัฒน์ พาทรัพย์มา เลขที่5 ม.6/2\n4. นายธนากร เขียวหวาน เลขที่8 ม.6/2\n5. นายพัสกร วัลละมาศ เลขที่9 ม.6/2\n6. นายจักรภัทร บุญศรี เลขที่11 ม.6/2\n \nเสนอ ม.กมลรัตน์ เพ็ชรพัฒน์')">สมาชิกกลุ่ม</button>
+
+<div id="earth-container"></div>
+
+<div style="text-align:center; margin-top:10px;">
+    <button class="layer-btn" onclick="showLayer('crust')">เปลือกโลก</button>
+    <button class="layer-btn" onclick="showLayer('mantle')">แมนเทิล</button>
+    <button class="layer-btn" onclick="showLayer('outercore')">แก่นโลกด้านนอก</button>
+    <button class="layer-btn" onclick="showLayer('innercore')">แก่นโลกด้านใน</button>
+</div>
+
+<!-- ====== เนื้อหาแต่ละชั้น ====== -->
+<div id="crust" class="layer-section">
+    <h2>ชั้นเปลือกโลก</h2>
+    <p>ชั้นเปลือกโลกเป็นชั้นบางที่สุดของโลก มีความหนาประมาณ 5–70 กม. ขึ้นอยู่กับพื้นที่</p>
+    <p>ประกอบด้วยหินหลายชนิด เช่น หินแกรนิตในเปลือกทวีป และหินบะซอลต์ในเปลือกมหาสมุทร</p>
+    <h3>ลักษณะสำคัญ:</h3>
+    <ul>
+        <li>เปลือกทวีป: หนา 30–70 กม., ส่วนใหญ่เป็นหินแกรนิต</li>
+        <li>เปลือกมหาสมุทร: หนา 5–10 กม., ส่วนใหญ่เป็นหินบะซอลต์</li>
+        <li>เป็นที่อยู่อาศัยของสิ่งมีชีวิตทั้งหมด</li>
+        <li>เกิดเหตุการณ์ทางธรณีวิทยา เช่น แผ่นดินไหว ภูเขาไฟ การเคลื่อนที่ของแผ่นเปลือกโลก</li>
+    </ul>
+    <h3>Diagram แสดงชั้น:</h3>
+    <div style="text-align:center;">
+        <div style="width:200px; height:200px; background:linear-gradient(to bottom, #3399ff 0%, #0066cc 100%); border-radius:50%; display:inline-block;">
+            <p style="color:#fff; text-align:center; padding-top:80px; font-weight:bold;">เปลือกโลก</p>
+        </div>
+    </div>
+</div>
+
+<div id="mantle" class="layer-section">
+    <h2>ชั้นแมนเทิล</h2>
+    <p>ชั้นแมนเทิลอยู่ใต้เปลือกโลก มีความหนาประมาณ 2,900 กม. ประกอบด้วยหินหนืด (peridotite)</p>
+    <h3>ลักษณะสำคัญ:</h3>
+    <ul>
+        <li>แบ่งเป็น upper mantle และ lower mantle</li>
+        <li>ไหลช้าแบบหนืด ทำให้เกิดการเคลื่อนตัวของแผ่นเปลือกโลก</li>
+        <li>กระบวนการคอนเวกชันทำให้เกิดภูเขาไฟและแผ่นดินไหว</li>
+        <li>อุณหภูมิสูง แต่ยังคงอยู่ในสภาพหนืด</li>
+    </ul>
+    <h3>Diagram แสดงชั้น:</h3>
+    <div style="text-align:center;">
+        <div style="width:200px; height:200px; background:linear-gradient(to bottom, #996633 0%, #663300 100%); border-radius:50%; display:inline-block;">
+            <p style="color:#fff; text-align:center; padding-top:80px; font-weight:bold;">แมนเทิล</p>
+        </div>
+    </div>
+</div>
+
+<div id="outercore" class="layer-section">
+    <h2>แก่นโลกชั้นนอก</h2>
+    <p>แก่นโลกด้านนอกเป็นของเหลว ประกอบด้วยเหล็กและนิกเกิล มีความหนาประมาณ 2,200 กม.</p>
+    <h3>ลักษณะสำคัญ:</h3>
+    <ul>
+        <li>การไหลของโลหะเหลวทำให้เกิดสนามแม่เหล็กโลก</li>
+        <li>ร้อนจัดแต่ไหลได้เหมือนน้ำร้อน</li>
+        <li>ถ่ายเทความร้อนจากแก่นโลกด้านในสู่แมนเทิล</li>
+        <li>มีบทบาทต่อการปกป้องโลกจากรังสีคอสมิก</li>
+    </ul>
+    <h3>Diagram แสดงชั้น:</h3>
+    <div style="text-align:center;">
+        <div style="width:200px; height:200px; background:linear-gradient(to bottom, #ff0000 0%, #cc0000 100%); border-radius:50%; display:inline-block;">
+            <p style="color:#fff; text-align:center; padding-top:80px; font-weight:bold;">แก่นโลกด้านนอก</p>
+        </div>
+    </div>
+</div>
+
+<div id="innercore" class="layer-section">
+    <h2>แก่นโลกชั้นใน</h2>
+    <p>แก่นโลกด้านในเป็นชั้นแข็ง ประกอบด้วยเหล็กและนิกเกิล รัศมีประมาณ 1,220 กม.</p>
+    <h3>ลักษณะสำคัญ:</h3>
+    <ul>
+        <li>แข็งแม้อุณหภูมิสูงถึง 5,400°C</li>
+        <li>แรงดันสูงมาก ทำให้โลหะไม่ไหลเหมือนแก่นโลกด้านนอก</li>
+        <li>กำหนดการถ่ายเทความร้อนและแรงดันขึ้นสู่แก่นโลกด้านนอกและแมนเทิล</li>
+        <li>การหมุนสัมพันธ์กับสนามแม่เหล็กของโลก</li>
+    </ul>
+    <h3>Diagram แสดงชั้น:</h3>
+    <div style="text-align:center;">
+        <div style="width:200px; height:200px; background:linear-gradient(to bottom, #ffff66 0%, #ffcc00 100%); border-radius:50%; display:inline-block;">
+            <p style="color:#000; text-align:center; padding-top:80px; font-weight:bold;">แก่นโลกด้านใน</p>
+        </div>
+    </div>
+</div>
+
+<script>
+// ----------------- สลับเนื้อหาแต่ละชั้น + URL hash -----------------
+function showLayer(id){
+    const sections = document.querySelectorAll('.layer-section');
+    sections.forEach(s => s.style.display = 'none');
+    document.getElementById(id).style.display = 'block';
+    window.location.hash = id;
+}
+
+window.addEventListener('load', ()=>{
+    const hash = window.location.hash.substring(1);
+    if(hash) showLayer(hash);
+});
+</script>
+
+</body>
+</html>
